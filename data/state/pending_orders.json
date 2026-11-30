@@ -1,11 +1,11 @@
 {
-  "decided_on": "2026-11-27",
+  "decided_on": "2026-11-30",
   "orders": [
     {
       "side": "sell",
       "ticker": "5020.T",
       "kind": "risk",
-      "reason": "stop_loss (-12.0%)"
+      "reason": "stop_loss (-8.4%)"
     }
   ]
 }
