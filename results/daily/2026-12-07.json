@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-07",
+  "strategy": "ensemble",
+  "starting_equity": 5207804.430285143,
+  "ending_equity": 5207804.430285143,
+  "cash": 562375.2315058453,
+  "n_positions": 17,
+  "exits": [],
+  "ai_signals": [],
+  "executed_buys": [],
+  "executed_sells": [],
+  "skipped": [],
+  "planned_orders": [],
+  "regime": "risk_on"
+}
