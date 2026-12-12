@@ -1,0 +1,598 @@
+{
+  "date": "2026-12-11",
+  "strategy": "ensemble",
+  "starting_equity": 5222594.43120067,
+  "ending_equity": 5223086.97750067,
+  "cash": 508567.7778058453,
+  "n_positions": 19,
+  "exits": [],
+  "ai_signals": [
+    {
+      "ticker": "9432.T",
+      "action": "sell",
+      "confidence": 0.2333333333333333,
+      "reason": "合議sell 1/3 [technical:sell(0.70)]"
+    },
+    {
+      "ticker": "4188.T",
+      "action": "buy",
+      "confidence": 0.36605061238886405,
+      "reason": "合議buy 2/3 [technical:buy(0.65), fundamental:buy(0.64)]"
+    },
+    {
+      "ticker": "4503.T",
+      "action": "buy",
+      "confidence": 0.3505061501794872,
+      "reason": "合議buy 2/3 [technical:buy(0.59), fundamental:buy(0.66)]"
+    },
+    {
+      "ticker": "9201.T",
+      "action": "buy",
+      "confidence": 0.34437752883333334,
+      "reason": "合議buy 2/3 [technical:buy(0.58), fundamental:buy(0.64)]"
+    },
+    {
+      "ticker": "9101.T",
+      "action": "buy",
+      "confidence": 0.41133125304863416,
+      "reason": "合議buy 2/3 [technical:buy(0.71), fundamental:buy(0.75)]"
+    },
+    {
+      "ticker": "9104.T",
+      "action": "buy",
+      "confidence": 0.3333660078283614,
+      "reason": "合議buy 2/3 [technical:buy(0.47), fundamental:buy(0.76)]"
+    },
+    {
+      "ticker": "9107.T",
+      "action": "buy",
+      "confidence": 0.34481969576462373,
+      "reason": "合議buy 2/3 [technical:buy(0.52), fundamental:buy(0.73)]"
+    },
+    {
+      "ticker": "5020.T",
+      "action": "buy",
+      "confidence": 0.43941783477263857,
+      "reason": "合議buy 2/3 [technical:buy(0.70), fundamental:buy(0.89)]"
+    },
+    {
+      "ticker": "5108.T",
+      "action": "buy",
+      "confidence": 0.3519992385889649,
+      "reason": "合議buy 2/3 [technical:buy(0.62), fundamental:buy(0.62)]"
+    },
+    {
+      "ticker": "4536.T",
+      "action": "buy",
+      "confidence": 0.40465495936170215,
+      "reason": "合議buy 2/3 [technical:buy(0.78), fundamental:buy(0.63)]"
+    },
+    {
+      "ticker": "4183.T",
+      "action": "buy",
+      "confidence": 0.3460369520894977,
+      "reason": "合議buy 2/3 [technical:buy(0.49), fundamental:buy(0.78)]"
+    },
+    {
+      "ticker": "4272.T",
+      "action": "buy",
+      "confidence": 0.3401699203921711,
+      "reason": "合議buy 2/3 [technical:buy(0.50), fundamental:buy(0.74)]"
+    },
+    {
+      "ticker": "4528.T",
+      "action": "buy",
+      "confidence": 0.3566819995829964,
+      "reason": "合議buy 2/3 [technical:buy(0.63), fundamental:buy(0.62)]"
+    },
+    {
+      "ticker": "5214.T",
+      "action": "buy",
+      "confidence": 0.3415407530480022,
+      "reason": "合議buy 2/3 [technical:buy(0.60), fundamental:buy(0.61)]"
+    },
+    {
+      "ticker": "5901.T",
+      "action": "buy",
+      "confidence": 0.3772355567114694,
+      "reason": "合議buy 2/3 [technical:buy(0.69), fundamental:buy(0.64)]"
+    },
+    {
+      "ticker": "6301.T",
+      "action": "buy",
+      "confidence": 0.3452135247235107,
+      "reason": "合議buy 2/3 [technical:buy(0.57), fundamental:buy(0.67)]"
+    },
+    {
+      "ticker": "6305.T",
+      "action": "buy",
+      "confidence": 0.3722355802304646,
+      "reason": "合議buy 2/3 [technical:buy(0.63), fundamental:buy(0.70)]"
+    },
+    {
+      "ticker": "6395.T",
+      "action": "buy",
+      "confidence": 0.35257713075617,
+      "reason": "合議buy 2/3 [technical:buy(0.50), fundamental:buy(0.80)]"
+    },
+    {
+      "ticker": "7272.T",
+      "action": "buy",
+      "confidence": 0.40516582198201867,
+      "reason": "合議buy 2/3 [technical:buy(0.66), fundamental:buy(0.79)]"
+    },
+    {
+      "ticker": "7459.T",
+      "action": "buy",
+      "confidence": 0.3929741617727591,
+      "reason": "合議buy 2/3 [technical:buy(0.74), fundamental:buy(0.62)]"
+    },
+    {
+      "ticker": "8253.T",
+      "action": "buy",
+      "confidence": 0.38366075081551115,
+      "reason": "合議buy 2/3 [technical:buy(0.62), fundamental:buy(0.76)]"
+    },
+    {
+      "ticker": "8511.T",
+      "action": "buy",
+      "confidence": 0.39813494802883503,
+      "reason": "合議buy 2/3 [technical:buy(0.73), fundamental:buy(0.66)]"
+    },
+    {
+      "ticker": "8804.T",
+      "action": "buy",
+      "confidence": 0.37864734949328555,
+      "reason": "合議buy 2/3 [technical:buy(0.63), fundamental:buy(0.73)]"
+    },
+    {
+      "ticker": "9048.T",
+      "action": "buy",
+      "confidence": 0.3914059395909091,
+      "reason": "合議buy 2/3 [technical:buy(0.71), fundamental:buy(0.66)]"
+    },
+    {
+      "ticker": "9364.T",
+      "action": "buy",
+      "confidence": 0.3674669337459287,
+      "reason": "合議buy 2/3 [technical:buy(0.67), fundamental:buy(0.61)]"
+    },
+    {
+      "ticker": "9616.T",
+      "action": "sell",
+      "confidence": 0.2333333333333333,
+      "reason": "合議sell 1/3 [technical:sell(0.70)]"
+    },
+    {
+      "ticker": "9622.T",
+      "action": "sell",
+      "confidence": 0.2333333333333333,
+      "reason": "合議sell 1/3 [technical:sell(0.70)]"
+    },
+    {
+      "ticker": "9882.T",
+      "action": "buy",
+      "confidence": 0.3507712140925925,
+      "reason": "合議buy 2/3 [technical:buy(0.56), fundamental:buy(0.70)]"
+    },
+    {
+      "ticker": "9989.T",
+      "action": "buy",
+      "confidence": 0.39533402848836335,
+      "reason": "合議buy 2/3 [technical:buy(0.74), fundamental:buy(0.64)]"
+    },
+    {
+      "ticker": "2153.T",
+      "action": "buy",
+      "confidence": 0.34140149066495923,
+      "reason": "合議buy 2/3 [technical:buy(0.48), fundamental:buy(0.78)]"
+    },
+    {
+      "ticker": "2613.T",
+      "action": "buy",
+      "confidence": 0.36096365367604616,
+      "reason": "合議buy 2/3 [technical:buy(0.66), fundamental:buy(0.61)]"
+    },
+    {
+      "ticker": "2784.T",
+      "action": "buy",
+      "confidence": 0.3764728793876286,
+      "reason": "合議buy 2/3 [technical:buy(0.64), fundamental:buy(0.69)]"
+    }
+  ],
+  "executed_buys": [
+    {
+      "ticker": "6472.T",
+      "price": 327.0,
+      "shares": 100,
+      "cost": 32700.0,
+      "reason": "合議buy 2/3 [technical:buy(0.72), fundamental:buy(0.65)]",
+      "confidence": 0.3906218451305418
+    },
+    {
+      "ticker": "6803.T",
+      "price": 105.0,
+      "shares": 200,
+      "cost": 21000.0,
+      "reason": "合議buy 2/3 [technical:buy(0.39), fundamental:buy(0.89)]",
+      "confidence": 0.33962843867460313
+    }
+  ],
+  "executed_sells": [],
+  "skipped": [
+    {
+      "ticker": "9989.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "8253.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "7272.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "4536.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "5020.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "8511.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "9048.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "5301.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "7203.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "5401.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "2784.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "4848.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "9503.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "2153.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "7459.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "4272.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "3105.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "8154.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "8411.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "6479.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "3099.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "5334.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "2503.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "2502.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "6395.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "5101.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "1801.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "9201.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "1803.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "4528.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "4183.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "4061.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "7004.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "4042.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "9364.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "5901.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "8424.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "5108.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "6674.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "6135.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "5333.T",
+      "reason": "資金不足/最小単元"
+    },
+    {
+      "ticker": "6504.T",
+      "reason": "資金不足/最小単元"
+    }
+  ],
+  "planned_orders": [
+    {
+      "side": "buy",
+      "ticker": "4188.T",
+      "confidence": 0.36605061238886405,
+      "reason": "合議buy 2/3 [technical:buy(0.65), fundamental:buy(0.64)]",
+      "atr": 37.885716029575896
+    },
+    {
+      "side": "buy",
+      "ticker": "4503.T",
+      "confidence": 0.3505061501794872,
+      "reason": "合議buy 2/3 [technical:buy(0.59), fundamental:buy(0.66)]",
+      "atr": 90.67857142857143
+    },
+    {
+      "side": "buy",
+      "ticker": "9201.T",
+      "confidence": 0.34437752883333334,
+      "reason": "合議buy 2/3 [technical:buy(0.58), fundamental:buy(0.64)]",
+      "atr": 84.07142857142857
+    },
+    {
+      "side": "buy",
+      "ticker": "9101.T",
+      "confidence": 0.41133125304863416,
+      "reason": "合議buy 2/3 [technical:buy(0.71), fundamental:buy(0.75)]",
+      "atr": 139.85714285714286
+    },
+    {
+      "side": "buy",
+      "ticker": "9104.T",
+      "confidence": 0.3333660078283614,
+      "reason": "合議buy 2/3 [technical:buy(0.47), fundamental:buy(0.76)]",
+      "atr": 153.85714285714286
+    },
+    {
+      "side": "buy",
+      "ticker": "9107.T",
+      "confidence": 0.34481969576462373,
+      "reason": "合議buy 2/3 [technical:buy(0.52), fundamental:buy(0.73)]",
+      "atr": 76.0
+    },
+    {
+      "side": "buy",
+      "ticker": "5020.T",
+      "confidence": 0.43941783477263857,
+      "reason": "合議buy 2/3 [technical:buy(0.70), fundamental:buy(0.89)]",
+      "atr": 33.32142857142857
+    },
+    {
+      "side": "buy",
+      "ticker": "5108.T",
+      "confidence": 0.3519992385889649,
+      "reason": "合議buy 2/3 [technical:buy(0.62), fundamental:buy(0.62)]",
+      "atr": 88.57142857142857
+    },
+    {
+      "side": "buy",
+      "ticker": "4536.T",
+      "confidence": 0.40465495936170215,
+      "reason": "合議buy 2/3 [technical:buy(0.78), fundamental:buy(0.63)]",
+      "atr": 52.17857142857143
+    },
+    {
+      "side": "buy",
+      "ticker": "4183.T",
+      "confidence": 0.3460369520894977,
+      "reason": "合議buy 2/3 [technical:buy(0.49), fundamental:buy(0.78)]",
+      "atr": 51.964285714285715
+    },
+    {
+      "side": "buy",
+      "ticker": "4272.T",
+      "confidence": 0.3401699203921711,
+      "reason": "合議buy 2/3 [technical:buy(0.50), fundamental:buy(0.74)]",
+      "atr": 39.92857142857143
+    },
+    {
+      "side": "buy",
+      "ticker": "4528.T",
+      "confidence": 0.3566819995829964,
+      "reason": "合議buy 2/3 [technical:buy(0.63), fundamental:buy(0.62)]",
+      "atr": 102.82142857142857
+    },
+    {
+      "side": "buy",
+      "ticker": "5214.T",
+      "confidence": 0.3415407530480022,
+      "reason": "合議buy 2/3 [technical:buy(0.60), fundamental:buy(0.61)]",
+      "atr": 184.21428571428572
+    },
+    {
+      "side": "buy",
+      "ticker": "5901.T",
+      "confidence": 0.3772355567114694,
+      "reason": "合議buy 2/3 [technical:buy(0.69), fundamental:buy(0.64)]",
+      "atr": 104.42857142857143
+    },
+    {
+      "side": "buy",
+      "ticker": "6301.T",
+      "confidence": 0.3452135247235107,
+      "reason": "合議buy 2/3 [technical:buy(0.57), fundamental:buy(0.67)]",
+      "atr": 164.14285714285714
+    },
+    {
+      "side": "buy",
+      "ticker": "6305.T",
+      "confidence": 0.3722355802304646,
+      "reason": "合議buy 2/3 [technical:buy(0.63), fundamental:buy(0.70)]",
+      "atr": 132.0
+    },
+    {
+      "side": "buy",
+      "ticker": "6395.T",
+      "confidence": 0.35257713075617,
+      "reason": "合議buy 2/3 [technical:buy(0.50), fundamental:buy(0.80)]",
+      "atr": 31.071428571428573
+    },
+    {
+      "side": "buy",
+      "ticker": "7272.T",
+      "confidence": 0.40516582198201867,
+      "reason": "合議buy 2/3 [technical:buy(0.66), fundamental:buy(0.79)]",
+      "atr": 36.82142857142857
+    },
+    {
+      "side": "buy",
+      "ticker": "7459.T",
+      "confidence": 0.3929741617727591,
+      "reason": "合議buy 2/3 [technical:buy(0.74), fundamental:buy(0.62)]",
+      "atr": 88.14285714285714
+    },
+    {
+      "side": "buy",
+      "ticker": "8253.T",
+      "confidence": 0.38366075081551115,
+      "reason": "合議buy 2/3 [technical:buy(0.62), fundamental:buy(0.76)]",
+      "atr": 112.07142857142857
+    },
+    {
+      "side": "buy",
+      "ticker": "8511.T",
+      "confidence": 0.39813494802883503,
+      "reason": "合議buy 2/3 [technical:buy(0.73), fundamental:buy(0.66)]",
+      "atr": 40.714285714285715
+    },
+    {
+      "side": "buy",
+      "ticker": "8804.T",
+      "confidence": 0.37864734949328555,
+      "reason": "合議buy 2/3 [technical:buy(0.63), fundamental:buy(0.73)]",
+      "atr": 64.28571428571429
+    },
+    {
+      "side": "buy",
+      "ticker": "9048.T",
+      "confidence": 0.3914059395909091,
+      "reason": "合議buy 2/3 [technical:buy(0.71), fundamental:buy(0.66)]",
+      "atr": 30.785714285714285
+    },
+    {
+      "side": "buy",
+      "ticker": "9364.T",
+      "confidence": 0.3674669337459287,
+      "reason": "合議buy 2/3 [technical:buy(0.67), fundamental:buy(0.61)]",
+      "atr": 80.78571428571429
+    },
+    {
+      "side": "buy",
+      "ticker": "9882.T",
+      "confidence": 0.3507712140925925,
+      "reason": "合議buy 2/3 [technical:buy(0.56), fundamental:buy(0.70)]",
+      "atr": 25.714285714285715
+    },
+    {
+      "side": "buy",
+      "ticker": "9989.T",
+      "confidence": 0.39533402848836335,
+      "reason": "合議buy 2/3 [technical:buy(0.74), fundamental:buy(0.64)]",
+      "atr": 95.71428571428571
+    },
+    {
+      "side": "buy",
+      "ticker": "2153.T",
+      "confidence": 0.34140149066495923,
+      "reason": "合議buy 2/3 [technical:buy(0.48), fundamental:buy(0.78)]",
+      "atr": 24.464285596510358
+    },
+    {
+      "side": "buy",
+      "ticker": "2613.T",
+      "confidence": 0.36096365367604616,
+      "reason": "合議buy 2/3 [technical:buy(0.66), fundamental:buy(0.61)]",
+      "atr": 33.5
+    },
+    {
+      "side": "buy",
+      "ticker": "2784.T",
+      "confidence": 0.3764728793876286,
+      "reason": "合議buy 2/3 [technical:buy(0.64), fundamental:buy(0.69)]",
+      "atr": 56.892857142857146
+    }
+  ],
+  "regime": "risk_on"
+}
