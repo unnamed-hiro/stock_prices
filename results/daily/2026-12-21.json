@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-21",
+  "strategy": "ensemble",
+  "starting_equity": 5196906.789621373,
+  "ending_equity": 5196906.789621373,
+  "cash": 518217.5887058454,
+  "n_positions": 19,
+  "exits": [],
+  "ai_signals": [],
+  "executed_buys": [],
+  "executed_sells": [],
+  "skipped": [
+    {
+      "ticker": "4183.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "4272.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "4042.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "6395.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "4471.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "5334.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "6902.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "7267.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "2153.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "5233.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "9513.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "7912.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "7004.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "7013.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "1802.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "3863.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "5301.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "9009.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "1801.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "2784.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "5101.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "7459.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "8830.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "3861.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "1812.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "9301.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "1803.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "3148.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "8804.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "7860.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "5802.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "9531.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "9503.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "5333.T",
+      "reason": "買い注文: 当日始値なし"
+    },
+    {
+      "ticker": "9501.T",
+      "reason": "買い注文: 当日始値なし"
+    }
+  ],
+  "planned_orders": [],
+  "regime": "risk_on"
+}
