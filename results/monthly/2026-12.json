@@ -1,0 +1,22 @@
+{
+  "month": "2026-12",
+  "equity_start": 5303927.802421372,
+  "equity_end": 5243636.786874791,
+  "deposits_in_month": 0,
+  "profit": -60291.01554658171,
+  "month_return_pct": -1.1367239108921767,
+  "cumulative_return_pct": 4.872735737495813,
+  "invested_capital": 5000000.0,
+  "benchmark_pct": null,
+  "alpha_pct": null,
+  "n_closed": 2,
+  "win_rate_pct": 0.0,
+  "avg_win": 0.0,
+  "avg_loss": -21830.91324999996,
+  "payoff_ratio": null,
+  "n_buys": 5,
+  "n_sell_execs": 2,
+  "risk_off_days": 1,
+  "earnings_skips": 0,
+  "trading_days": 20
+}
